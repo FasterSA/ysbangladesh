@@ -1,0 +1,12 @@
+{
+  "name": "youth-startup-bangladesh",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Youth Startup Bangladesh — interactive product prototype (web + mobile)",
+  "scripts": {
+    "dev": "npm --prefix apps/web run dev",
+    "build": "npm --prefix apps/web run build",
+    "typecheck": "npm --prefix apps/web run lint && npm --prefix apps/mobile run typecheck",
+    "mobile": "npm --prefix apps/mobile run start"
+  }
+}

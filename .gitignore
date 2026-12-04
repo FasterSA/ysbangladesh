@@ -1,0 +1,12 @@
+node_modules/
+.next/
+out/
+dist/
+.expo/
+web-build/
+*.tsbuildinfo
+.env
+.env.local
+next-env.d.ts
+dist-web/
+dist-single/
